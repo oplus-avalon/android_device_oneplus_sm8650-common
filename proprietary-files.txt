@@ -120,7 +120,6 @@ vendor/lib64/libarmemlog.so
 
 # Audio effects
 vendor/lib64/soundfx/libasphere.so
-vendor/lib64/soundfx/libquasar.so
 vendor/lib64/soundfx/libshoebox.so
 
 # Audio models
